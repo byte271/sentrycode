@@ -1,0 +1,52 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/sentry-core",
+    "crates/sentry-fingerprint",
+    "crates/sentry-diff",
+    "crates/sentry-oracle",
+    "crates/sentry-honeytoken",
+    "crates/sentry-policy",
+    "crates/sentry-audit",
+    "crates/sentry-capture",
+    "crates/sentryd",
+    "crates/sentry-canary",
+    "crates/sentry-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+license = "MIT"
+
+[workspace.dependencies]
+sentry-core = { path = "crates/sentry-core" }
+sentry-fingerprint = { path = "crates/sentry-fingerprint" }
+sentry-diff = { path = "crates/sentry-diff" }
+sentry-oracle = { path = "crates/sentry-oracle" }
+sentry-honeytoken = { path = "crates/sentry-honeytoken" }
+sentry-policy = { path = "crates/sentry-policy" }
+sentry-audit = { path = "crates/sentry-audit" }
+sentry-capture = { path = "crates/sentry-capture" }
+sentryd = { path = "crates/sentryd" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+anyhow = "1"
+thiserror = "1"
+sha2 = "0.10"
+ed25519-dalek = "2"
+getrandom = "0.2"
+aho-corasick = "1"
+glob = "0.3"
+clap = { version = "4", features = ["derive"] }
+ratatui = "0.28"
+crossterm = "0.28"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

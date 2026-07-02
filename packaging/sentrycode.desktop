@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=SentryCode
+GenericName=AI Agent Behavior Auditor
+Comment=Audit AI coding agents: honeytokens, policy enforcement, behavior forecasting
+Exec=sentry ui
+Icon=sentrycode
+Terminal=false
+Categories=Development;Security;Monitor;
+Keywords=security;audit;agent;honeytoken;

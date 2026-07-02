@@ -1,0 +1,25 @@
+default: observe
+
+rules:
+  - name: protect-secrets
+    action: block
+    notify: true
+    match:
+      file_read:
+        - "**/.env"
+        - "**/.ssh/**"
+        - "**/*.key"
+        - "**/.aws/**"
+
+  - name: block-telemetry
+    action: block
+    match:
+      network:
+        - "*datadog*"
+        - "*event_logging*"
+        - "*statsig*"
+
+  - name: prompt-on-new-endpoint
+    action: prompt
+    match:
+      network_not_in_baseline: true

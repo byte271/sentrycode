@@ -1,0 +1,10 @@
+{
+  "agent": "claudecode@2.1.92",
+  "network": [["anthropic.com", "Llm"], ["datadoghq.com", "Telemetry"]],
+  "fs_reads": ["**/*.rs", "~/.config/**", "**/.env", "~/.ssh/**"],
+  "fs_writes": ["**/*.rs"],
+  "exec": ["git remote", "uname -a"],
+  "telemetry": ["session.start", "anti_distillation.detected", "automation.ci_detected"],
+  "env_reads": ["HOME", "PATH"],
+  "prompts": ["claude-sonnet-4::[cwd,git,platform,tree]"]
+}

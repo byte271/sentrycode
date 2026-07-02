@@ -1,0 +1,27 @@
+[package]
+name = "sentry-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "sentry"
+path = "src/main.rs"
+
+[dependencies]
+sentry-core.workspace = true
+sentry-capture.workspace = true
+sentry-honeytoken.workspace = true
+sentry-fingerprint.workspace = true
+sentry-diff.workspace = true
+sentry-oracle.workspace = true
+sentry-policy.workspace = true
+sentry-audit.workspace = true
+sentryd.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+ratatui.workspace = true
+crossterm.workspace = true

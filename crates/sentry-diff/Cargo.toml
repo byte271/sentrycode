@@ -1,0 +1,10 @@
+[package]
+name = "sentry-diff"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+sentry-core.workspace = true
+serde.workspace = true

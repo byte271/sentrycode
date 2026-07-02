@@ -1,0 +1,16 @@
+[package]
+name = "sentryd"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+sentry-core.workspace = true
+sentry-capture.workspace = true
+sentry-honeytoken.workspace = true
+sentry-fingerprint.workspace = true
+sentry-policy.workspace = true
+sentry-audit.workspace = true
+serde.workspace = true
+anyhow.workspace = true

@@ -1,0 +1,15 @@
+[package]
+name = "sentry-oracle"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+sentry-core.workspace = true
+sentry-diff.workspace = true
+sentry-honeytoken.workspace = true
+sentry-policy.workspace = true
+serde.workspace = true
+serde_yaml.workspace = true
+anyhow.workspace = true

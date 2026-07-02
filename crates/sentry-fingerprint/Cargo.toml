@@ -1,0 +1,9 @@
+[package]
+name = "sentry-fingerprint"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+sentry-core.workspace = true
